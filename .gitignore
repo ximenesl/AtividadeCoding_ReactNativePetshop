@@ -1,0 +1,30 @@
+node_modules/
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Ignorar arquivos gerados por IA ou IDEs de IA
+.gemini/
+.gemini-artifacts/
+.ai/
+.cline/
+
+# Variáveis de ambiente
+.env
+.env.*
